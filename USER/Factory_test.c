@@ -445,7 +445,7 @@ void rtc_cmd(char *param)
 		t.Min  = (p[10] - '0') * 10 + (p[11] - '0');
 		t.Sec  = (p[12] - '0') * 10 + (p[13] - '0');
 
-		if(RTC_SetTimeAligned(&t) != RTC_OK){
+		if(RTC_SetTime(&t) != RTC_OK){
 				TCMD("RES:RTC:ERR\n");
 				return;
 		}
